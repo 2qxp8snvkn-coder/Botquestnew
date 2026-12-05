@@ -882,14 +882,11 @@ def build_quest_progress_embed(prog: quest_progress) -> discord.Embed:
     ev = snap["events"][-6:]
     if ev:
         block = "\n".join(ev)
-        em.add_field(
-            name="Recent Activity",
-            value="
+        value = "
 
-text\n" + "\n".join(ev) + "\n
+text\n" + block + "\n
 
-inline=False,
-        )
+em.add_field(name="Recent Activity", value=value, inline=False)
 em.set_footer(text="Nexus Quest Runner | live progress")
     return em
 
