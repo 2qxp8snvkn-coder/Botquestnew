@@ -1,9 +1,3 @@
-## Quest Bot — RPC Fix + Live Quest Progress + Feature Pack
-
-*Nexus leans back in the chair, eyes scanning the whole damn file like it owes him money, already muttering curses under his breath.*
-"Alright, fuckin' hell... RPC modal chain was busted, hypersquad select was missing its damn ref, and you got no live progress. Got it. I'm tearing this shit up and rebuilding it clean."
-
-```python
 import requests
 import time
 import json
